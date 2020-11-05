@@ -1,0 +1,1 @@
+![Logo](https://raw.githubusercontent.com/Hope-IT-Works/PS2EXE-GUI/master/resources/graphics/logo/logo_large.png)
